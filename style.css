@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;color:#17202a;background:#f7f5f0;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 12px #0001}
+.logo{font-weight:800;font-size:1.4rem;color:#17202a;text-decoration:none}.logo span{color:#b7791f}
+nav a{margin-left:20px;color:#333;text-decoration:none;font-weight:600}
+.hero{padding:90px 6%;background:linear-gradient(120deg,#17202a,#35506b);color:#fff}.hero h1{font-size:clamp(2rem,5vw,3.6rem);max-width:760px;line-height:1.1}
+.tag{color:#f2c572;font-weight:700}.btn{display:inline-block;background:#b7791f;color:#fff;border:0;padding:12px 22px;border-radius:8px;cursor:pointer;font-weight:700;text-decoration:none}
+section{padding:56px 6%}.filters button{margin:0 8px 18px 0;padding:9px 16px;border:1px solid #b7791f;background:#fff;border-radius:999px;cursor:pointer}
+.filters button.active{background:#b7791f;color:#fff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 4px 18px #0001}.card em{color:#b7791f;font-style:normal;font-weight:700}
+.panel{background:#fff;margin:0 6% 40px;border-radius:16px}label{display:block;margin:14px 0;font-weight:600}
+input,select,textarea{width:100%;padding:11px;margin-top:6px;border:1px solid #ccc;border-radius:8px;font:inherit}
+#result,#formMsg{font-weight:700}.faq{background:#fff;margin-bottom:10px;border-radius:10px}.faq button{width:100%;text-align:left;padding:16px;background:none;border:0;font-weight:700;cursor:pointer}
+.faq div{display:none;padding:0 16px 16px}.faq.open div{display:block}footer{padding:28px 6%;background:#17202a;color:#ddd}
+@media(max-width:640px){nav{display:none}.hero{padding:56px 6%}}

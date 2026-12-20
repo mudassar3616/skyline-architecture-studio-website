@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skyline Architecture Studio — Practice Website</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="logo" href="#">Skyline<span>Studio</span></a><nav><a href="#projects">Projects</a><a href="#estimator">Estimator</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></header>
+<section class="hero"><p class="tag">Practice / sample website — not a real business</p><h1>Spaces designed around how you live and work.</h1><p>Sample architecture studio portfolio with project filtering and a rough cost estimator.</p><a class="btn" href="#estimator">Estimate my project</a></section>
+<section id="projects"><h2>Sample projects</h2>
+<div class="filters"><button data-filter="all" class="active">All</button><button data-filter="home">Homes</button><button data-filter="office">Offices</button><button data-filter="retail">Retail</button></div>
+<div class="grid" id="projectGrid"></div><p id="noResult" hidden>No sample projects in this category.</p></section>
+<section id="estimator" class="panel"><h2>Project cost estimator (sample rates)</h2>
+<label>Project type <select id="type"><option value="4500">Home — PKR 4,500 / sq ft</option><option value="5500">Office — PKR 5,500 / sq ft</option><option value="6500">Retail — PKR 6,500 / sq ft</option></select></label>
+<label>Area (sq ft) <input id="area" type="number" min="100" value="1800"></label>
+<label>Finish <select id="finish"><option value="1">Standard</option><option value="1.25">Premium (+25%)</option><option value="1.5">Luxury (+50%)</option></select></label>
+<button class="btn" id="calc">Calculate estimate</button><p id="result" aria-live="polite"></p></section>
+<section id="faq"><h2>FAQ</h2>
+<div class="faq"><button>How long does a sample design take?</button><div>Typically 4–8 weeks for concept and drawings in this sample workflow.</div></div>
+<div class="faq"><button>Is the estimator a final quote?</button><div>No. It uses sample rates only and is for practice/demo purposes.</div></div>
+<div class="faq"><button>Do you handle approvals?</button><div>This sample site only demonstrates the enquiry flow.</div></div></section>
+<section id="contact" class="panel"><h2>Start a sample enquiry</h2><form id="form" novalidate>
+<label>Name <input id="name" required></label><label>Email <input id="email" type="email" required></label>
+<label>Message <textarea id="msg" required minlength="10"></textarea></label>
+<button class="btn">Send enquiry</button><p id="formMsg" aria-live="polite"></p></form></section>
+<footer>Skyline Studio — practice project. All names, projects and rates are sample data.</footer>
+<script src="script.js"></script></body></html>
